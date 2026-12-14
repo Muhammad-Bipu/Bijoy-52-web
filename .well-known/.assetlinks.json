@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.muhammad_bipu.twa",
+        "sha256_cert_fingerprints": ["46:BC:89:BB:11:91:84:19:12:F9:DB:0E:2B:F5:F8:A6:EA:52:77:23:B9:D0:E7:0C:64:F6:4D:D3:15:CE:FC:00"]
+      }
+    }]
