@@ -1,0 +1,15 @@
+{
+  "name": "Bijoy 52 Web",
+  "short_name": "Bijoy 52",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
